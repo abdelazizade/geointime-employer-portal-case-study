@@ -46,22 +46,6 @@ The app is fully bilingual (**English / Arabic with RTL**) and has **light and d
 | Pages redesigned to the new design system | **30+** |
 
 ```
-Commits per month (2025-11 → 2026-12)
-2025-11 ▏ 20
-2025-12 ▎ 32
-2026-01 █ 114
-2026-02 █ 96
-2026-03 ▌ 57
-2026-04 ▊ 83
-2026-05 █ 96
-2026-06 █▎ 125
-2026-07 █ 103
-2026-08 █ 107
-2026-09 █ 94
-2026-10 ██ 201
-2026-11 ████ 395
-2026-12 █ 103 (month in progress)
-```
 
 ---
 
