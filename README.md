@@ -33,22 +33,6 @@ The app is fully bilingual (**English / Arabic with RTL**) and has **light and d
 
 ---
 
-## 📊 Impact in numbers
-
-| Metric | Value |
-|---|---|
-| Commits authored | **1,600+** |
-| New features (`[add]`) | **430+** |
-| Bug tickets resolved (`[bug]`) | **480+** |
-| Fixes and enhancements (`[fix]`) | **460+** |
-| Lines changed | **~415k added / ~195k removed** |
-| Reports built | **15+** |
-| Pages redesigned to the new design system | **30+** |
-
-```
-
----
-
 ## 🚀 Key contributions
 
 ### 1. Design system and Release 0 redesign
@@ -96,10 +80,6 @@ I designed a **shared report kit** (API layer, base facade, page shell, filters,
 - An **Approval inbox** that merges several request types into one view
 - Lazy-loaded dropdowns, scroll to the first invalid field on save, and plan-based feature flags
 
-### 7. Quality and engineering workflow
-- Resolved **480+ bug tickets** with one focused commit per ticket
-- Scoped **Karma/Jasmine** test suites per feature, with unit-tested mappers
-- Wrote AI-assisted engineering workflows (Claude Code skills and agents) for redesigns, diff guards that catch functional drift, and automated UI audits across light/dark × EN/AR × 3 viewports
 
 ---
 
@@ -147,6 +127,6 @@ export class ItemsFacade {
 
 ## 🧰 Tech stack
 
-**Angular 14** · **TypeScript** · **RxJS 7** · **Angular Material** · **Bootstrap 5** · **SCSS design tokens** · **ngx-translate (EN/AR, RTL)** · **STOMP / WebSocket** · **Maps and geofencing** · **Karma / Jasmine** · **Git / Jira** · **Figma**
+**Angular ** · **TypeScript** · **RxJS** · **Angular Material** · **Bootstrap 5** · **SCSS design tokens** · **ngx-translate (EN/AR, RTL)** · **STOMP / WebSocket** · **Maps and geofencing** · **Karma / Jasmine** · **Git / Jira** · **Figma**
 
 See [CONTRIBUTIONS.md](CONTRIBUTIONS.md) for a month-by-month timeline.
