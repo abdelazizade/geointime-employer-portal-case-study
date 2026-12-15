@@ -1,8 +1,8 @@
 # GeoInTime Employer Portal: Frontend Case Study
 
-![Angular](https://img.shields.io/badge/Angular-14-DD0031?logo=angular&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-4.7-3178C6?logo=typescript&logoColor=white)
-![RxJS](https://img.shields.io/badge/RxJS-7-B7178C?logo=reactivex&logoColor=white)
+![RxJS](https://img.shields.io/badge/RxJS-B7178C?logo=reactivex&logoColor=white)
 ![Angular Material](https://img.shields.io/badge/Angular%20Material-14-3F51B5?logo=angular&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?logo=bootstrap&logoColor=white)
 ![SCSS](https://img.shields.io/badge/SCSS-Design%20System-CC6699?logo=sass&logoColor=white)
