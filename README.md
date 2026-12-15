@@ -9,7 +9,7 @@
 ![i18n](https://img.shields.io/badge/i18n-EN%20%2F%20AR%20(RTL)-0A7E8C)
 
 > **Role:** Frontend Engineer at **Acuanix**
-> **Period:** November 2025 to present
+> **Period:** July 2025 to present
 > **Product:** GeoInTime, a workforce management SaaS (employer web portal)
 
 > ℹ️ The GeoInTime source code is proprietary and private. This repository describes my work there. It contains no company code: every snippet below was written for this page to illustrate a pattern.
